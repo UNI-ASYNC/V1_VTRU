@@ -1,0 +1,14 @@
+{
+  "observed_date": "2026-12-16",
+  "network": "Vitruveo",
+  "method": "Vitruveo Chain Tools get_nft_info",
+  "contract": "0xABA06E4A2Eb17C686Fc67C81d26701D9b82e3a41",
+  "tokenId": "1",
+  "collection": "Vortex",
+  "symbol": "VTX",
+  "metadata_name": "Vortex NFT",
+  "decoded_metadata_bytes": 188,
+  "decoded_metadata_sha256": "ebb26ec4bcdcd4001bb52f217a459364e4b22e15cd0e41ef9a71d744d8541fa8",
+  "owner_result": "Unknown",
+  "limit": "No block tag returned. This identifies a collection at lookup time. It cannot establish a V1 purchase, owner, payment or film right."
+}

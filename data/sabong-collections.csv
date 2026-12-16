@@ -1,0 +1,5 @@
+contract,collection,symbol,token_id_queried,observed_date,method,limit
+0x855b9fa4bb3af6d5947552830ea09f74d3f6d620,Sabong Evolution Hatchling,SHAT,1,2026-12-16,Vitruveo Chain Tools get_nft_info,Unpinned current collection metadata only
+0xef2fd0bebde06ca8121d8c86ee2a8df4015480d0,Sabong Evolution Permits NFT,SEPER,30011,2026-12-16,Vitruveo Chain Tools get_nft_info,Unpinned current collection metadata only
+0x97336ac0c0Ba1b5B4CaE5D3ed65714cdE1c86B5c,Sabong Evolution Partner NFT,SEP,1,2026-12-16,Vitruveo Chain Tools get_nft_info,Unpinned current collection metadata only
+0x047aeA572c510ecE553151E0dAa4fd84AC69928E,Sabong Studios Share Units,S3U,1,2026-12-16,Vitruveo Chain Tools get_nft_info,Unpinned current collection metadata only

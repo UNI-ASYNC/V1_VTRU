@@ -1,0 +1,6 @@
+published_UTC,description,tag,tag_commit,release_url,attached_binary_count
+2023-09-22T15:42:13Z,Testnet release v0.5.1,v0.5.1,de923ea1c33e3566d028972cf4f97ec437190b23,https://github.com/Vitruveo/vitruveo-protocol-old/releases/tag/v0.5.1,0
+2024-01-24T21:40:09Z,MainNet RC2 v0.5.4,v0.5.4,a610acebb1a5b8c879292e86a94ad9a72af353b4,https://github.com/Vitruveo/vitruveo-protocol-old/releases/tag/v0.5.4,0
+2024-04-05T15:31:53Z,MainNet RC3 v0.5.5,v0.5.5,3cb751132cacae1d8b9e4236db19447f8c83da2c,https://github.com/Vitruveo/vitruveo-protocol-old/releases/tag/v0.5.5,0
+2024-04-09T03:01:53Z,MainNet RC3 v0.5.6,v0.5.6,9d00d7e22a0279772d6d1d5c3be7bfead1b08f8f,https://github.com/Vitruveo/vitruveo-protocol-old/releases/tag/v0.5.6,0
+2024-04-11T21:34:02Z,MainNet RC3 v0.5.7,v0.5.7,c32806042235843fcfa7eaf78c5871dd604822ab,https://github.com/Vitruveo/vitruveo-protocol-old/releases/tag/v0.5.7,0

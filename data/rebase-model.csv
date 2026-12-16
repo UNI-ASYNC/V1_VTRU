@@ -1,0 +1,6 @@
+scenario,first_epoch_tx,first_target,first_index,first_change_percent,365_epoch_index,365_epoch_change_percent,units_after_365_per_1000,interpretation
+miss,7499,10000,100000000,0,100000000,0,1000,Illustration only. Constant fraction of changing goal for 365 boundaries.
+minimum,7500,10000,100065753,0.065753,127114479,27.114479,1271.14479,Illustration only. Constant fraction of changing goal for 365 boundaries.
+target,10000,10000,100087671,0.087671,137693135,37.693135,1376.93135,Illustration only. Constant fraction of changing goal for 365 boundaries.
+upper weighting,12500,10000,100109588,0.109588,149149006,49.149006,1491.49006,Illustration only. Constant fraction of changing goal for 365 boundaries.
+above weighting,14000,10000,100109588,0.109588,149149006,49.149006,1491.49006,Illustration only. Constant fraction of changing goal for 365 boundaries.

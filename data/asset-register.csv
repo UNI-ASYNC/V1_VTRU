@@ -1,0 +1,36 @@
+asset_or_program,classification,sources_or_leads,reconciliation_needed
+VUL and SafuuX,Earlier allocations,P1 P2,"Identify each qualified contribution, vesting, early rebase, conversion and refund."
+VTRU native,Native coin,R1 VA1,Prove the accepted terminal state and rebase index. Exclude locked backing from duplicate totals.
+VTRU contract,Contract accounting,T2 T3,Resolve tokenSupply and totalSupply against the deployed version before using either.
+wVTRU,Wrapper,R3 T3 VA1,"Reconcile mint, redemptions, backing, pending fees and reserve movements."
+VTRU on BNB Chain and Ethereum,External representations,T2 VA2,Match source lock or burn and destination issuance by message and chain ID.
+VTRO and VTRO Staker,Token and separate stake,R7 VA1 VA2,"Obtain the qualifying deposits, unstake dates, bonus ledger and airdrop."
+VUSD and VUSD.1,Distinct labels,T2 VA1 VA2,Establish if contracts differ. Only VUSD.1 is dated by that name.
+"USDC, USDT and USDTB on Vitruveo",Settlement assets,VA1 VA2,"Capture precise contract, decimals and bridge reserves. USDTB has no separate date."
+wPOL,Wrapper,VA1,"Map chain, backing, custody and release events."
+CoreStake and LibStaker,Staking records,VA1 T2,Match each stake to cash flows and rewards at its own cutoff.
+CoreVestV2,Vesting contract label,T2,"Verify grant, revocation, claim and remaining cliff. The label alone cannot date a grant."
+VEO,Registry label,T2,"Resolve purpose, runtime, owner records and issuance."
+VIBE and VIBErator,Program and NFT or credit rights,T2 VA1,"Separate grants, deposited funds, allocations, NFT ownership and actual paid claims."
+VERSE,NFT and units,T2 VA1,Trace NFT ownership and changes in attached units. Exclude later VIP exchanges.
+Vortex or VTX,NFT,T2 T5 VA1 G5 G10,Trace owed quantity separately from minted IDs and swapped IDs.
+"AIWGEN, SHARDS and AI Wars",Dashboard labels and possible product links,VA2,"Find original issuer, identifier, offer and rights before linking them."
+"NFTs, POD licenses and VNFTz",Rights and inventory,VA1,Prove unique token IDs and distinguish licenses from ownership.
+VShare and VMonsters,Schedule labels,VA1,"Identify their contract, format, ownership and any outstanding proceeds."
+Booster and Super Booster,Offers,P5 P6 P8,"Separate purchase, grant, reward and revenue-share bases."
+Nexus and Maxim,Legacy choices,P6 P7,"Trace surrender, counterpart asset, benefit election and any residual entitlement."
+Points and referral rights,Allocation rules,R2 P6,Obtain eligibility lists and distributions separately from coin supply.
+Validators and node rights,Licenses and service,P4 T2,"Separate purchase, grant, active signer history and compensation."
+"UGAIN, VITEX and related stakers",Exchange and positions,VA1 VA2,"Match each pool, lock, principal, rate change and exit. Resolve UGains naming."
+"V3DEX, VITDEX and VITDEX LP",Exchange and liquidity,VA1 VA2,"Separate inventory, pool shares, fees and reserve assets."
+"SEVO, wSEVO and SEVO claims","Token, wrapper and entitlement",W1 E5 VA1,"Separate a liquid balance, claims record, qualifying floor, multiplier and APR."
+SEVO-X and SEVO-X Staked,BSC sale and lock,S1 VA2,"Trace distinct purchase, allocation, bridge, vesting, cancellation and refund events."
+"EARN, EARN 2.0 and EARN3 Early",Orders,E1 E2 S5 E5 VA2,"Check terms by purchase date, payout denomination and rollover consent."
+EFT,Folio units,S4 VA2,"Join owner record to pool inflows, weekly payment or burn and redemption."
+S3U,Studio units,E3 VA1 G13,"Seek the actual instrument, unit register, voting or distribution terms."
+SEP and SEPER,Separate schedule labels,VA1 G6 G13,Current reads identify SEP as Partner and SEPER as Permits. Verify V1 ownership and rights.
+"Partner NFTs, Eggs and Rooster Passes",Collectibles and access leads,VA2 E7 G13,"Prove issuer, mint, hatch or access, and transfer of benefits."
+Hatchlings or SHAT,NFT,VA1 R5 G13,"Reconcile IDs, game records, matching eligibility and prize transfers."
+SSCRED and Deal Credits,Credit programs,VA2 E5,Obtain a dated conversion table. Do not assume all credits qualified.
+"YES NFT, ARTIX and digital art",Context only,VA2,Check issuer and chain before attributing any V1 rights.
+"VIP, PreTrend and Yieldable",Outside V1 focus,VA2,Keep later conversions and acquisition activity separate from the closing ledger.

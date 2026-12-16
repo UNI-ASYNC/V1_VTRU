@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "network": "Vitruveo",
+  "method": "Vitruveo Chain Tools get_block_by_number",
+  "blocks": [
+    {
+      "number": "0",
+      "hash": "0xac64a02522c4da1c7641bce90ecd6af7ddf97445367d345ff0988764f288e442",
+      "stateRoot": "0x80123df67c2ebb103dbd10bff86c0e118a5949b7a516751d6b026de23d798ec2",
+      "timestamp": "0"
+    },
+    {
+      "number": "1",
+      "hash": "0xe55d0e6c6d05aac815f51f6a44e5ac8f5b200c2dcf4ff3e35df017f902e72a11",
+      "stateRoot": "0x80123df67c2ebb103dbd10bff86c0e118a5949b7a516751d6b026de23d798ec2",
+      "timestamp": "1767265130"
+    },
+    {
+      "number": "5209284",
+      "hash": "0x5bea17c5226f2794d8c4aee8754e852060e4ff683aa949d55a8fa8a17b6f2077",
+      "stateRoot": "0xfc408ab82a94a55e3ee14af9b9cebd0c47b1a9bdb64f4dd55f5980cd6118bd91",
+      "timestamp": "1793329884"
+    }
+  ]
+}

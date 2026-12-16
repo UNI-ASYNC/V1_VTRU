@@ -1,0 +1,85 @@
+group,tracker_label,schedule_match,schedule_label,from,through,scope_or_test,sources
+Digital Arts,Artistax,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Digital Arts,Bought Collectible Art 1,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Digital Arts,Sold Collectible Art 1,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Digital Arts,Sold Print Art 1,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Digital Arts,Tezos NFTs,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Native Coins,AVAX,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,BNB,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,ETH,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,HYVE,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,POL,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,RON,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,SOL,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,TEZ,no specific schedule match,,,,External network context,VA2 VA1
+Native Coins,VTRU,label normalized,Native VTRU,2026-01-15,2026-01-15,Investigate product and chain,VA2 VA1
+Native Coins,XRP,no specific schedule match,,,,External network context,VA2 VA1
+ETH Bridged,ETH on Arbitrum,no specific schedule match,,,,External network context,VA2 VA1
+ETH Bridged,ETH on Base,no specific schedule match,,,,External network context,VA2 VA1
+ETH Bridged,ETH on Optimism,no specific schedule match,,,,External network context,VA2 VA1
+ETH Bridged,WETH on BNB Chain,no specific schedule match,,,,External network context,VA2 VA1
+VTRU Bridged,VTRU on BNB Chain,no specific schedule match,,,,Match reserve and message ID,VA2 VA1
+VTRU Bridged,VTRU on Ethereum,no specific schedule match,,,,Match reserve and message ID,VA2 VA1
+USDC,USDC on Arbitrum,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Avalanche,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on BNB Chain,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Base,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Ethereum,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Hyve,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Optimism,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Polygon,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Ronin,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Solana,no specific schedule match,,,,External network context,VA2 VA1
+USDC,USDC on Vitruveo,label normalized,USDC,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+USDT,USDT on Arbitrum,no specific schedule match,,,,External network context,VA2 VA1
+USDT,USDT on Avalanche,no specific schedule match,,,,External network context,VA2 VA1
+USDT,USDT on BNB Chain,no specific schedule match,,,,External network context,VA2 VA1
+USDT,USDT on Ethereum,no specific schedule match,,,,External network context,VA2 VA1
+USDT,USDT on Optimism,no specific schedule match,,,,External network context,VA2 VA1
+USDT,USDT on Polygon,no specific schedule match,,,,External network context,VA2 VA1
+USDT,USDT on Vitruveo,label normalized,USDT,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+USDT,USDTB on Vitruveo,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Positions,SEVO-X Staked,no specific schedule match,,,,Check BSC separately,VA2 VA1
+Positions,UGAIN Single Staker,possible family only,SingleStaker positions,2026-01-06,2026-01-06,Reconcile principal and accrual separately,VA2 VA1
+Positions,VITEX Single Staker,possible family only,SingleStaker positions,2026-01-06,2026-01-06,Reconcile principal and accrual separately,VA2 VA1
+Positions,VITEX Staker,no specific schedule match,,,,Reconcile principal and accrual separately,VA2 VA1
+Positions,VITEX Ugain Staker,no specific schedule match,,,,Reconcile principal and accrual separately,VA2 VA1
+Positions,VTRO Staker,no specific schedule match,,,,Reconcile principal and accrual separately,VA2 VA1
+Positions,VTRU Staked,label normalized,CoreStake (VTRU Staked),2025-12-30,2025-12-30,Reconcile principal and accrual separately,VA2 VA1
+Positions,WSEVO Single Staker,possible family only,SingleStaker positions,2026-01-06,2026-01-06,Reconcile principal and accrual separately,VA2 VA1
+Positions,WVTRU Ugain Staker,no specific schedule match,,,,Reconcile principal and accrual separately,VA2 VA1
+Positions,YES NFT,no specific schedule match,,,,Reconcile principal and accrual separately,VA2 VA1
+Positions,Yieldable,no specific schedule match,,,,"Later program, exclude from V1 totals absent dated basis",VA2 VA1
+ARTISTAX Tokens,ARTIX,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,AIWGEN,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,SHARDS,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VERSE,named in schedule,VERSE,2026-01-15,2026-01-15,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VIBE,named in schedule,VIBE,2026-01-15,2026-01-15,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VIP,no specific schedule match,,,,"Later program, exclude from V1 totals absent dated basis",VA2 VA1
+Vitruveo Tokens,VNFTz,named in schedule,VNFTz,2026-01-01,2026-01-03,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VORTEX,label normalized,Vortex,2026-01-15,2026-01-15,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VTRO,named in schedule,VTRO,2026-01-15,2026-01-15,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VUSD,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,VUSD.1,named in schedule,VUSD.1,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,wPOL,named in schedule,wPOL,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+Vitruveo Tokens,wVTRU,label normalized,WVTRU,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+Sabong,EARN,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Sabong,EARN3 Early,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Sabong,EFT,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Sabong,HATCHLINGS,label normalized,Hatchlings (SHAT),2026-01-04,2026-01-05,Investigate product and chain,VA2 VA1
+Sabong,ROOSTER PASSES,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Sabong,S3U,named in schedule,S3U,2026-01-01,2026-01-03,Investigate product and chain,VA2 VA1
+Sabong,SEP,named in schedule,SEP,2026-01-01,2026-01-03,Investigate product and chain,VA2 VA1
+Sabong,SEVO,"claims only, balance date unresolved",SEVO claims,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+Sabong,SEVO-X,no specific schedule match,,,,Check BSC separately,VA2 VA1
+Sabong,SSCRED,no specific schedule match,,,,Investigate product and chain,VA2 VA1
+Sabong,wSEVO,named in schedule,wSEVO,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+HYVE Tokens,Hyve SHADE Staking,no specific schedule match,,,,External network context,VA2 VA1
+HYVE Tokens,Presale on Hyve,no specific schedule match,,,,External network context,VA2 VA1
+HYVE Tokens,SHADE on Hyve,no specific schedule match,,,,External network context,VA2 VA1
+HYVE Tokens,XRVG on Hyve,no specific schedule match,,,,External network context,VA2 VA1
+Vitruveo Exchange,UGAIN,named in schedule,UGAIN,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+Vitruveo Exchange,V3DEX,named in schedule,V3DEX,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
+Vitruveo Exchange,VITDEX,named in schedule,VITDEX,2026-01-01,2026-01-03,Investigate product and chain,VA2 VA1
+Vitruveo Exchange,VITDEX LP,named in schedule,VITDEX LP,2026-01-04,2026-01-05,Investigate product and chain,VA2 VA1
+Vitruveo Exchange,VITEX,named in schedule,VITEX,2025-12-31,2025-12-31,Investigate product and chain,VA2 VA1
