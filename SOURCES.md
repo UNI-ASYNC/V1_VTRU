@@ -4,7 +4,7 @@
 
 The dates identify the announcement, scheduled event or observation as labeled. An issuer statement establishes what was communicated. A syndicated copy or a podcast directory can repeat that statement without independently corroborating it. Descriptions of episodes are drawn from show notes unless identified otherwise. Social mirrors and pointers are leads. Check the original before drawing a conclusion about payment, ownership or delivery.
 
-Public material reviewed through **16 December 2026**. Source publishers retain rights to their material. The tables and tests here are UNI-ASYNC’s analysis. Links can move or require access.
+Public material reviewed through **18 December 2026**. Source publishers retain rights to their material. The tables and tests here are UNI-ASYNC’s analysis. Links can move or require access.
 
 ## Origins, governance and offers
 
@@ -28,6 +28,12 @@ Public material reviewed through **16 December 2026**. Source publishers retain 
 | <a id="r3"></a>**R3** | 2024-07-24 | [Vitruveo](https://vitruveochain.medium.com/wvtru-begins-trading-on-vtru-swap-29a7c899729a) | wVTRU trading on VTRU Swap. |
 | <a id="r8"></a>**R8** | 2024 | [Vitruveo](https://vitruveochain.medium.com/vitruveo-achieves-major-milestone-with-usdc-integration-0d25257f85ba) | USDC integration announcement. Verify backing separately. |
 | <a id="r6"></a>**R6** | Reference | [BVI Financial Services Commission](https://www.bvifsc.vg/searches-bvi-registered-entities) | Company search procedure only. No entity extract here. |
+| <a id="l1"></a>**L1** | 2023-07-12 | [Vulcan Blockchain](https://vulcanchain.medium.com/community-announcement-securing-funds-and-restructuring-for-future-success-c0f668a92433) | Restructuring, treasury custody, reported expenses and pending bridge. Issuer statement, not audited accounts. |
+| <a id="l2"></a>**L2** | 2022-12-23 | [Vulcan Blockchain](https://vulcanchain.medium.com/vulcan-dao-vulg-what-are-they-f8179e8e2489) | Proposed DAO voting and network governance. Proposal is not evidence of implementation. |
+| <a id="l3"></a>**L3** | 2023-03-29 | [Vulcan Blockchain](https://vulcanchain.medium.com/letter-from-the-founder-blockchain-progress-update-43f7083c6c98) | Founder development update and Hyperverse by Decentology relaunch plan. Issuer representation. |
+| <a id="l4"></a>**L4** | 2023-06-16 | [Vulcan Blockchain](https://vulcanchain.medium.com/vulcan-roadmap-upgrade-and-mainnet-release-5e2b688714f5) | Roadmap and reported testnet progress, not proof of a completed handover. |
+| <a id="l5"></a>**L5** | 2023-08-21 | [Bryan Legend](https://medium.com/@bryanlegend/bryan-legend-founder-of-vulcan-blockchain-resigns-29fd9fbc76fc) | Retrospective account of resignation on July 10, 2023. First-party account; not independent verification of title or ownership. |
+| <a id="l6"></a>**L6** | 2023-07-12 | [BscScan](https://bscscan.com/address/0x0A372DA8afdA0714dA7a49198946Fad438E3d9Ac) | BSC address published in restructuring announcement. Explorer history not independently retrieved in this pass. |
 
 ## Film and production leads
 

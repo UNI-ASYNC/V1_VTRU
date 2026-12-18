@@ -90,7 +90,12 @@ class EvidenceTests(unittest.TestCase):
 
     def test_10_research_registers(self):
         refs = {r["id"] for r in rows("sources.csv")}
-        self.assertEqual(len(refs), 68)
+        self.assertEqual(len(refs), 74)
+        legacy = rows("legacy-custody-register.csv")
+        self.assertEqual(len({r["id"] for r in legacy}), 9)
+        for r in legacy:
+            self.assertLessEqual(set(r["source_ids"].split()), refs)
+        self.assertEqual(sum("0x0A372DA8afdA0714dA7a49198946Fad438E3d9Ac" in r["observation"] for r in legacy), 1)
         questions = rows("questions.csv")
         ids = {q["ID"] for q in questions}
         self.assertEqual(len(questions), 73)

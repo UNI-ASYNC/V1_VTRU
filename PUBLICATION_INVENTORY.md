@@ -2,11 +2,11 @@
 
 [Overview](README.md) · [File-level SHA-256 inventory](PUBLICATION_INVENTORY.csv) · [Sources](SOURCES.md) · [Reproduction instructions](checks/README.md)
 
-**Edition of December 16, 2026** · This repository is the public report. It contains Markdown chapters, CSV registers, selected public blockchain evidence and Python checks.
+**Edition of December 18, 2026** · This repository is the public report. It contains Markdown chapters, CSV registers, selected public blockchain evidence and Python checks.
 
 | Area | Included | Limit |
 |---|---|---|
-| Historical review | Seven linked reports and question pages, 68 source entries and 73 questions | The chronology is still open to corrections and missing records |
+| Historical review | Eight linked reports and question pages, 74 source entries, 73 core questions and six legacy custody follow-ups | The chronology is still open to corrections and missing records |
 | V1 software history | Five release references, 56 public Techbubble repos, 222 Scope commits, 20 tree checks, 14 pinned source files and the separate later-game path test | Commit attribution and path names cannot show every development repository or deployment |
 | Products and snapshots | 35 research groups, 84 tracker labels and 29 dated items or classes | No full V1 asset or holder dump |
 | Sabong | Current [collection observations](data/sabong-collections.csv), offer comparisons, audit fingerprints, Scope changes and source leads | Original complete implementation, full daily series, settlement and refunds unverified |

@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Source register](../SOURCES.md) · [CSV for filtering](../data/questions.csv)
 
-These 73 questions record what remains to be established. Each request identifies the kind of evidence that could resolve it. Question IDs remain stable across editions, so the numbering has a gap. The 29 Sabong questions are QW1–5, QS1–5, QE1–5, QN1–5, QR1–5 and QX07–10. QV1–6 cover the tracker separately.
+These 73 core questions record what remains to be established. Six additional targeted legacy custody follow-ups are tracked separately in [the July 2023 supplement](LEGACY_CUSTODY_2023.md#4-investigation-queue--separate-from-the-existing-73-question-register). Each request identifies the kind of evidence that could resolve it. Question IDs remain stable across editions, so the numbering has a gap. The 29 Sabong questions are QW1–5, QS1–5, QE1–5, QN1–5, QR1–5 and QX07–10. QV1–6 cover the tracker separately.
 
 Submit only public, non-sensitive citations in [Issues](https://github.com/UNI-ASYNC/V1_VTRU/issues). Keep account exports and private correspondence out of public submissions.
 

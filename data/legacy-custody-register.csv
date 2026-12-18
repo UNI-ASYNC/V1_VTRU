@@ -1,0 +1,10 @@
+id,date,source_ids,observation,classification,limitation
+LC1,2022-12-23,P1,OOXY development company and community-owned network representation,issuer_statement,No executed corporate/IP transfer or governance records established.
+LC2,2022-12-23,L2,DAO and community governance proposal,issuer_statement,Implementation and scope unresolved.
+LC3,2023-03-29,L3,Development milestones and Decentology relaunch plan,issuer_statement,No acceptance or payment trail established by announcement.
+LC4,2023-06-16,L4,Testnet progress and roadmap,issuer_statement,Reported progress not independently certified delivery.
+LC5,2023-07-12,L1,Resignation and treasury transfer reported,issuer_statement,Verify actual custody and signed approvals.
+LC6,2023-07-12,L1 L6,Published BSC Safe 0x0A372DA8afdA0714dA7a49198946Fad438E3d9Ac,public_address_disclosed,History and control unverified in this pass.
+LC7,2023-07-12,L1,Reported spending: USD 6200000 to 6500000 inclusive of operating costs,issuer_statement,Not audited or vendor-specific.
+LC8,2023-07-12,L1,Reported pending bridge 150257 USDT from Ethereum to BSC,issuer_statement,Completion or refund not established.
+LC9,2023-08-21,L5,Retrospective resignation date July 10 2023,first_party_account,Does not establish chain of title or operational control.

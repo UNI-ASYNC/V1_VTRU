@@ -2,7 +2,7 @@
 
 Independent public research on Vitruveo from conception through V1. Covers token supply, validators, NFT sales, Vortex and AI Wars, Sabong Evolution, EARN and the evidence for the V1 cutoff.
 
-**UNI-ASYNC Research · 16 December 2026 · Public historical review, open investigation**
+**UNI-ASYNC Research · 18 December 2026 · Public historical review, open investigation**
 
 The public record connects Vortex to the AIWARS dashboard and identifies V1 code that tracked a Sabong marketing balance. We can also verify the successor’s opening state for a selected set of accounts. **The accepted V1 closing block, complete asset ledger and holder-by-holder settlement remain unresolved.** Successor evidence is used only to test continuity.
 
@@ -17,9 +17,11 @@ The public record connects Vortex to the AIWARS dashboard and identifies V1 code
 | [5. VaWa’s snapshot dates](research/SNAPSHOTS.md) | Six windows from December 30, 2025 to January 15, 2026, frozen and live balances, and missing block references |
 | [6. V1 monetary rules and the chain boundary](research/CHAIN_EVIDENCE.md) | Rebase model, supply calls, three block headers, 132 account proofs and limits of the opening sample |
 | [7. Outstanding questions](research/OUTSTANDING_QUESTIONS.md) | 73 questions with the evidence needed for each, including 29 core Sabong questions and six for VaWa |
+| [8. Legacy: Vulcan governance and treasury custody](research/LEGACY_CUSTODY_2023.md) | December 2022–July 2023 development and restructuring statements, public Safe reference and open custody questions |
 
 ## Findings at a glance
 
+- **Legacy custody.** The [July 2023 public announcement](research/LEGACY_CUSTODY_2023.md) reported a change in treasury control, development and operating expenses of $6.2–6.5 million, and a pending bridge transfer. These are issuer representations; the expense and treasury ledgers need verification.
 - **NFT sales.** Vitruveo [reported more than $1 million](SOURCES.md#p8) in combined Booster and Super Booster sales. The release does not state a film budget. The [Vortex-to-AIWARS change](SOURCES.md#g5) establishes a dashboard connection, leaving any production agreement and use of funds open.
 - **Sabong.** [January 2025 source changes](research/SABONG_SOURCE.md) show the addition, correction and removal of a marketing balance entry in Scope. We have not identified the original complete Sabong platform repository. The [SEVO-X listing](SOURCES.md#s1) shows a canceled pool and a displayed contribution figure. Refunds and net receipts require transaction records.
 - **Claims.** The [EARN descriptions](research/SABONG.md) differ on payout denomination. The staking update distinguishes APR from net BTC multiplier gains. The daily factors, order-level rules and settled payments are necessary to calculate a holder’s balance.
